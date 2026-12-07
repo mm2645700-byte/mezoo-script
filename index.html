@@ -1,0 +1,74 @@
+<!DOCTYPE html>ٍٍ
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviator Signal Panel - MEZOO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="bg-watermark" dir="ltr">
+    <div class="marquee-row row-1">MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • </div>
+    <div class="marquee-row row-2">MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • </div>
+    <div class="marquee-row row-3">MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • MEZOO • </div>
+  </div>
+
+  <div class="login-box" id="loginSection">
+    <div class="logo">AVIATOR MEZOO</div>
+    <p class="subtitle">أدخل بيانات الدخول الخاصة بك للوصول إلى لوحة التوقعات</p>
+
+    <div class="input-group">
+      <label for="playerIdInput">معرّف اللاعب (Player ID)</label>
+      <input type="text" id="playerIdInput" placeholder="مثال: 8492014" />
+    </div>
+
+    <div class="input-group">
+      <label for="passwordInput">كود التفعيل (Access Password)</label>
+      <input type="password" id="passwordInput" placeholder="••••••••" />
+    </div>
+
+    <button class="btn" id="loginBtn">دخول النظام</button>
+    <p class="error-msg" id="errorMsg">بيانات الدخول غير صحيحة أو انتهت مدة الكود.</p>
+  </div>
+
+  <div class="dashboard" id="dashboardSection">
+    <div class="top-bar">
+      <div class="user-badge">ID: <span id="displayUserId">---</span></div>
+      <div class="timer-badge" id="sessionTimer">00:00:00</div>
+      <button class="logout-btn" id="logoutBtn">خروج</button>
+    </div>
+
+    <div class="predictor-area">
+      <div class="radar-circle">
+        <div class="plane-icon">✈️</div>
+        <div class="multiplier-value" id="predictionValue">1.00x</div>
+        <div class="status-text" id="statusText">جاهز للفحص</div>
+      </div>
+      <button class="btn next-btn" id="predictBtn">توقع الجولة القادمة</button>
+    </div>
+
+    <div class="live-feed">
+      <div class="feed-header">
+        <div><span class="live-dot"></span>الرهانات المباشرة</div>
+        <div id="activePlayersCount">412 لاعب متصل</div>
+      </div>
+
+      <table class="bets-table">
+        <thead>
+          <tr>
+            <th>اللاعب</th>
+            <th>الرهان</th>
+            <th>السحب</th>
+            <th>الربح</th>
+          </tr>
+        </thead>
+        <tbody id="betsTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
