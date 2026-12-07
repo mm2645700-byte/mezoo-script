@@ -33,7 +33,6 @@ body {
   position: relative;
 }
 
-/* خلفية العلامة المائية */
 .bg-watermark {
   position: fixed;
   inset: 0;
@@ -88,7 +87,6 @@ body {
   100% { transform: translateX(0%); }
 }
 
-/* حاويات الواجهة */
 .login-box,
 .dashboard {
   position: relative;
@@ -187,7 +185,6 @@ body {
   display: none;
 }
 
-/* لوحة التحكم */
 .dashboard {
   display: none;
   max-width: 520px;
@@ -295,7 +292,6 @@ body {
   margin: 0 auto;
 }
 
-/* جدول الرهانات المباشرة */
 .live-feed {
   padding: 14px clamp(12px, 3.5vw, 18px);
 }
@@ -362,7 +358,6 @@ body {
   font-size: clamp(11px, 3vw, 12px);
 }
 
-/* شريط السوشيال ميديا */
 .social-bar {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -432,14 +427,12 @@ body {
   border-color: rgba(37, 211, 102, 0.55);
 }
 
-/* شاشات صغيرة جداً */
 @media (max-width: 360px) {
   .social-bar {
     grid-template-columns: 1fr;
   }
 }
 
-/* شاشات كبيرة (تابلت ولابتوب) */
 @media (min-width: 768px) {
   .dashboard {
     max-width: 560px;
